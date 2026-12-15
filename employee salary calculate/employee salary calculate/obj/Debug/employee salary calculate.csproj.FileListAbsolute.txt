@@ -1,0 +1,11 @@
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\bin\Debug\employee salary calculate.exe.config
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\bin\Debug\employee salary calculate.exe
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\bin\Debug\employee salary calculate.pdb
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee salary calculate.csproj.AssemblyReference.cache
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee_salary_calculate.Form1.resources
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee_salary_calculate.Properties.Resources.resources
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee salary calculate.csproj.GenerateResource.cache
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee salary calculate.csproj.CoreCompileInputs.cache
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee salary calculate.exe
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee salary calculate.pdb
+C:\Users\phamo\Desktop\employee salary calculate\employee salary calculate\obj\Debug\employee salary calculate.exe.config
