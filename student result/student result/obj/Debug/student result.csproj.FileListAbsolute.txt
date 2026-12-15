@@ -1,0 +1,11 @@
+C:\Users\phamo\Desktop\student result\student result\bin\Debug\student result.exe.config
+C:\Users\phamo\Desktop\student result\student result\bin\Debug\student result.exe
+C:\Users\phamo\Desktop\student result\student result\bin\Debug\student result.pdb
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student result.csproj.AssemblyReference.cache
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student_result.Form1.resources
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student_result.Properties.Resources.resources
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student result.csproj.GenerateResource.cache
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student result.csproj.CoreCompileInputs.cache
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student result.exe
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student result.pdb
+C:\Users\phamo\Desktop\student result\student result\obj\Debug\student result.exe.config
