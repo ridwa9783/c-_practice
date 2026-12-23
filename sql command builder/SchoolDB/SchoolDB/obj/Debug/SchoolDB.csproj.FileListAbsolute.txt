@@ -1,0 +1,11 @@
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\bin\Debug\SchoolDB.exe.config
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\bin\Debug\SchoolDB.exe
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\bin\Debug\SchoolDB.pdb
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.csproj.AssemblyReference.cache
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.Form1.resources
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.Properties.Resources.resources
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.csproj.GenerateResource.cache
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.csproj.CoreCompileInputs.cache
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.exe
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.pdb
+C:\Users\phamo\Desktop\SchoolDB\SchoolDB\obj\Debug\SchoolDB.exe.config
