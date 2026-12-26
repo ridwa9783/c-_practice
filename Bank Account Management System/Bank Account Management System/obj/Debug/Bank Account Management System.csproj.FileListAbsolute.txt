@@ -1,0 +1,11 @@
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe.config
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.pdb
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.AssemblyReference.cache
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank_Account_Management_System.Form1.resources
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank_Account_Management_System.Properties.Resources.resources
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.GenerateResource.cache
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.CoreCompileInputs.cache
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.pdb
+C:\Users\phamo\Desktop\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe.config
